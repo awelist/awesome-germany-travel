@@ -1,41 +1,95 @@
-doc "Awesome Name" {
+doc "Awesome Germany Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Germany, covering official tourism portals, rail networks, regional guides, cultural highlights, and remote work resources.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Germany is a dynamic Central European destination bridging historic medieval towns, alpine mountain ranges, industrial heritage regions, and vibrant modern cultural capitals. This list is intended for cultural travelers, history enthusiasts, rail-transit explorers, and architectural researchers.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government entry portals, tourism boards, and national weather services.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Germany Travel (DZT)](https://www.germany.travel/) - Official national tourist board portal featuring destination guides, castle routes, and cultural itineraries.
+    | - [Federal Foreign Office (Auswärtiges Amt)](https://www.auswaertiges-amt.de/en) - Official consular portal for Schengen visa entry rules, passport requirements, and travel warnings.
+    | - [DWD Weather (Deutscher Wetterdienst)](https://www.dwd.de/EN/) - Official national meteorological service providing weather forecasts, severe weather warnings, and climate tracking.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation" {
+    | Navigating national railway systems, high-speed ICE networks, regional buses, and air travel.
+    |
+    | - [Deutsche Bahn (DB Navigator)](https://www.bahn.com/) - Official national railway booking platform for ICE, IC, and regional train tickets across Germany.
+    | - [Lufthansa](https://www.lufthansa.com/) - National flag carrier operating major international hubs in Frankfurt (FRA) and Munich (MUC) alongside domestic routes.
+    | - [FlixBus](https://www.flixbus.com/) - Major long-distance coach network connecting hundreds of German towns and cities affordably.
+    | - [Berlin Brandenburg Airport (BER)](https://ber.berlin-airport.de/en.html) - Primary international aviation gateway for the capital region with direct rail connections.
+  }
+
+  section "Destinations & Regions" {
+    section "Berlin & Brandenburg" {
+      | - [Visit Berlin](https://www.visitberlin.de/en) - Official municipal tourism site detailing historic quarters, museums, art galleries, and public transit info.
+      | - [BVG Berlin Transport](https://www.bvg.de/en) - Official route planner and ticketing guide for Berlin's U-Bahn, S-Bahn, trams, and buses.
+    }
+
+    section "Bavaria & Munich" {
+      | - [Official Munich Tourism](https://www.muenchen.de/en) - Visitor portal for exploring the Bavarian capital, Marienplatz, English Garden, and local beer gardens.
+      | - [Bavarian Palace Administration](https://www.schloesser.bayern.de/index.htm) - Official visitor guide for fairytale castles including Neuschwanstein, Linderhof, and Herrenchiemsee.
+    }
+
+    section "Baden-Württemberg & Black Forest" {
+      | - [Black Forest Tourism (Schwarzwald)](https://www.blackforest-tourism.com/) - Official regional guide for hiking trails, thermal spas, cuckoo clock villages, and Lake Titisee.
+      | - [Stuttgart Region Tourism](https://www.stuttgart-tourist.de/en) - Official portal for visiting Stuttgart's Mercedes-Benz and Porsche museums, vineyards, and Palace Square.
+    }
+
+    section "North Rhine-Westphalia & Rhineland" {
+      | - [Tourism NRW](https://www.nrw-tourism.com/) - Regional guide for Cologne Cathedral, industrial heritage sites in the Ruhr Valley, and the Rhine Gorge.
+      | - [Cologne Tourist Board](https://www.colognetourism.com/) - Official visitor guide for Cologne's historic old town, museum landscape, and seasonal events.
+    }
+
+    section "Hamburg & Northern Germany" {
+      | - [Hamburg Tourism](https://www.hamburg.com/tourism/) - Official portal for exploring the historic Speicherstadt warehouse district, Elbphilharmonie, and harbor tours.
     }
   }
 
+  section "Digital Nomad & Remote Work" {
+    | Resources for freelancers, startup founders, and remote professionals relocating to Germany.
+    |
+    | - [Make it in Germany (Federal Government Portal)](https://www.make-it-in-germany.com/en/) - Official government portal for skilled professionals, freelancers, and visa application procedures.
+    | - [Betahaus Berlin](https://www.betahaus.com/) - One of Europe's pioneer coworking spaces and community hubs for digital nomads and creators.
+  }
+
+  section "Safety & Emergency Services" {
+    | Practical advice on emergency contacts, medical services, and local safety rules.
+    |
+    | - [112 Emergency Hotline](https://www.bkk-kaufland.de/) - Direct nationwide emergency number for fire and medical rescue services.
+    | - [110 Police Emergency Line](https://www.polizei.de/) - Direct nationwide emergency number for police assistance across Germany.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +100,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
